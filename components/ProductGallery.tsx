@@ -72,6 +72,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
+import Image from 'next/image'
 import type { ProductMedia } from '@/types/product'
 
 export default function ProductGallery({ media, productName }: { media: ProductMedia[]; productName: string }) {
@@ -105,13 +106,15 @@ export default function ProductGallery({ media, productName }: { media: ProductM
           current.type === 'video' ? (
             <video src={current.url} controls playsInline className="h-full w-full object-cover" />
           ) : (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
+            <Image
               // key = brand-new element per image, so no stale "complete" state carries over
               key={current.url}
               ref={imgRef}
               src={current.url}
               alt={current.alt}
+              fill
+              sizes="(max-width: 768px) 100vw, 50vw"
+              unoptimized
               // the first image is the page's main visual — fetch it first
               loading={active === 0 ? 'eager' : undefined}
               fetchPriority={active === 0 ? 'high' : undefined}
@@ -143,8 +146,14 @@ export default function ProductGallery({ media, productName }: { media: ProductM
               }`}
             >
               {item.url ? (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img src={item.url} alt={item.alt} className="h-full w-full object-cover" />
+                <Image
+                  src={item.url}
+                  alt={item.alt}
+                  width={64}
+                  height={64}
+                  unoptimized
+                  className="h-full w-full object-cover"
+                />
               ) : null}
             </button>
           ))}
