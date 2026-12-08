@@ -478,7 +478,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
-import { Menu, X, ShoppingBag, Truck } from 'lucide-react'
+import { Menu, X, ShoppingBag, Truck, BookOpen } from 'lucide-react'
 import { trackContact } from '@/lib/meta-pixel'
 import { announcement } from '@/lib/config'
 
@@ -489,6 +489,7 @@ const leftLinks = [
   { href: '/', label: 'Home' },
   { href: '/#about', label: 'About' },
   { href: '/products/imperial-wood', label: 'Shop' },
+  { href: '/blogs', label: 'Blogs' },
 ]
 
 const TRACK_HREF = '/track'
@@ -554,6 +555,7 @@ export default function Navbar({ mode = 'solid' }: { mode?: 'solid' | 'auto' }) 
     { href: '/', label: 'Home' },
     { href: '/#about', label: 'About' },
     { href: '/products/imperial-wood', label: 'Shop' },
+    { href: '/blogs', label: 'Blogs' },
     { href: TRACK_HREF, label: 'Track Order' },
     { href: WHATSAPP_URL, label: 'Contact', external: true },
   ]
