@@ -16,6 +16,7 @@ export default function FeaturedPost({ post }: { post: BlogCardPost }) {
             priority
             sizes="(min-width: 1024px) 700px, 100vw"
             className="object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.02] motion-reduce:transition-none"
+            unoptimized
           />
         ) : null}
       </Link>

@@ -144,6 +144,7 @@ export default async function BlogPostPage({ params }: Props) {
                 priority
                 sizes="(min-width: 1024px) 1024px, 100vw"
                 className="object-cover"
+                unoptimized
               />
             </div>
           </div>
