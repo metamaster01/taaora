@@ -24,9 +24,9 @@ export default function PromoBanner({ product }: { product: Product }) {
           className="absolute inset-0"
         >
           <picture>
-            <source media="(max-width: 639px)" srcSet="/banner-mobile.webp" />
+            <source media="(max-width: 639px)" srcSet="/winter-banner-mobile.png" />
             <Image
-              src="/banner-website.webp"
+              src="/winter-banner-website.png"
               alt=""
               fill
               onError={() => setImageError(true)}
