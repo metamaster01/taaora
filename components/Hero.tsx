@@ -975,6 +975,7 @@ export default function Hero({ product }: { product: Product }) {
             height={550}
             sizes="(max-width: 1024px) 480px, 1000px"
             className={`h-[clamp(48px,4vw,82px)] w-auto max-w-none flex-none opacity-70 ${flip ? '-scale-x-100' : ''}`}
+            unoptimized
           />
         ))}
       </div>
@@ -999,6 +1000,7 @@ export default function Hero({ product }: { product: Product }) {
             height={1975}
             sizes="(max-width: 1024px) 110px, 190px"
             className="h-auto w-full drop-shadow-[0_8px_24px_rgba(0,0,0,0.45)]"
+            unoptimized
           />
         </motion.div>
       </motion.div>
@@ -1021,6 +1023,7 @@ export default function Hero({ product }: { product: Product }) {
           height={1057}
           sizes="200px"
           className="relative h-[clamp(120px,19vh,150px)] w-auto opacity-90 drop-shadow-[0_10px_30px_rgba(0,0,0,0.5)] lg:h-[clamp(170px,27vh,300px)] lg:opacity-100"
+          unoptimized
         />
       </motion.div>
 
@@ -1039,6 +1042,7 @@ export default function Hero({ product }: { product: Product }) {
           height={600}
           sizes="260px"
           className="h-auto w-full"
+          unoptimized
         />
       </motion.div>
 

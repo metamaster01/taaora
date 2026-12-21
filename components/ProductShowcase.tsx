@@ -139,6 +139,7 @@ function Strip({ position }: { position: 'top' | 'bottom' }) {
         fill
         sizes="170px"
         className="object-cover object-top"
+        unoptimized
       />
     </div>
   )
