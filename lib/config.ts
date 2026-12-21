@@ -8,11 +8,11 @@ export const COD_ENABLED = true
 
 // ₹50 handling fee, in paise. Applied only to COD orders — change this one
 // number to adjust the fee everywhere it's shown or charged.
-export const COD_HANDLING_FEE_PAISE = 9900
+export const COD_HANDLING_FEE_PAISE = 500
 
 
 
  export const announcement = {
        enabled: true,
-       messages: ['Diwali offer — extra 20% off', 'Free shipping on every order above ₹500', 'New arrivals are here! Check them out now.'],
+       messages: ['🎄 Winter sale — extra 20% off 🎄', '🎄 Free shipping on every prepaid order 🎄', '🎄 New arrivals are here! Check them out now. 🎄'],
      }
